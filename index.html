@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Central de Análise de Boletins EJA</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#eef3fa;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#0d47a1,#1976d2);
+    color:#fff;
+    text-align:center;
+    padding:45px 20px;
+    box-shadow:0 5px 18px rgba(0,0,0,.15);
+}
+
+header img{
+    width:95px;
+    margin-bottom:15px;
+}
+
+header h1{
+    font-size:2.2rem;
+    margin-bottom:10px;
+}
+
+header p{
+    opacity:.95;
+    font-size:1.05rem;
+}
+
+.container{
+    max-width:1200px;
+    margin:50px auto;
+    padding:0 20px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(360px,1fr));
+    gap:35px;
+}
+
+.card{
+
+    background:#fff;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+    transition:.3s;
+    display:flex;
+    flex-direction:column;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.top{
+
+    background:#1976d2;
+    color:white;
+    text-align:center;
+    padding:30px;
+
+}
+
+.top .emoji{
+
+    font-size:70px;
+    margin-bottom:10px;
+
+}
+
+.content{
+
+    padding:30px;
+    flex:1;
+
+}
+
+.content h2{
+
+    color:#0d47a1;
+    margin-bottom:15px;
+
+}
+
+.content p{
+
+    color:#666;
+    line-height:1.7;
+    margin-bottom:20px;
+
+}
+
+ul{
+
+    list-style:none;
+    margin-bottom:25px;
+
+}
+
+ul li{
+
+    padding:8px 0;
+
+}
+
+.button{
+
+    display:block;
+    margin-top:auto;
+    text-decoration:none;
+    text-align:center;
+    background:#0d47a1;
+    color:white;
+    padding:18px;
+    font-size:17px;
+    font-weight:600;
+    transition:.3s;
+
+}
+
+.button:hover{
+
+    background:#1565c0;
+
+}
+
+footer{
+
+    margin-top:60px;
+    text-align:center;
+    padding:25px;
+    color:#666;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<img src="21grelogo.png" alt="Logo 21ª GRE">
+
+<h1>📊 Central de Análise de Boletins EJA</h1>
+
+<p>
+Escolha abaixo o tipo de boletim que deseja analisar.
+Cada sistema foi desenvolvido para uma estrutura específica.
+</p>
+
+</header>
+
+<div class="container">
+
+<div class="cards">
+
+<div class="card">
+
+<div class="top">
+
+<div class="emoji">🎓</div>
+
+<h2>Boletim Integral</h2>
+
+</div>
+
+<div class="content">
+
+<p>
+
+Utilize esta opção para analisar boletins do Ensino Integral.
+
+</p>
+
+<ul>
+
+<li>✅ Leitura automática do PDF</li>
+
+<li>✅ Relatórios completos</li>
+
+<li>✅ Identificação de alunos em risco</li>
+
+<li>✅ Análise de notas e frequência</li>
+
+</ul>
+
+</div>
+
+<a class="button"
+href="https://ejaanalisedeboletim-ok.vercel.app/"
+target="_blank">
+
+🚀 ACESSAR SISTEMA
+
+</a>
+
+</div>
+
+<div class="card">
+
+<div class="top">
+
+<div class="emoji">📚</div>
+
+<h2>Boletim Modular</h2>
+
+</div>
+
+<div class="content">
+
+<p>
+
+Sistema destinado exclusivamente aos boletins do Ensino Modular, cuja estrutura é diferente do Integral.
+
+</p>
+
+<ul>
+
+<li>✅ Compatível com boletins do Módulo</li>
+
+<li>✅ Ausência de notas</li>
+
+<li>✅ Pendências por componente</li>
+
+<li>✅ Relatórios personalizados</li>
+
+</ul>
+
+</div>
+
+<a class="button"
+href="https://aplicacaoejamoduloboletim.vercel.app/"
+target="_blank">
+
+🚀 ACESSAR SISTEMA
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+21ª GRE • Sistema de Análise de Boletins • 2026
+
+</footer>
+
+</body>
+</html>
